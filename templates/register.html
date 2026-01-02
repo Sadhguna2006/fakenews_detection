@@ -1,0 +1,469 @@
+{% load static%}
+<!DOCTYPE html>
+<!-- Created By CodingNepal -->
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Registration|Credit Card</title>
+  <link rel="stylesheet" href="{% static 'reg/style.css' %}">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+
+  <!-- basic -->
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- mobile metas -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="initial-scale=1, maximum-scale=1">
+  <!-- site metas -->
+  <title>Services</title>
+  <meta name="keywords" content="">
+  <meta name="description" content="">
+  <meta name="author" content="">
+  <!-- bootstrap css -->
+  <link rel="stylesheet" type="text/css" href="{% static 'reg/css/bootstrap.min.css' %}">
+  <!-- style css -->
+  <link rel="stylesheet" type="text/css" href="{% static 'reg/css/style.css' %}">
+  <!-- Responsive-->
+  <link rel="stylesheet" href="{% static 'reg/css/responsive.css' %}">
+  <!-- fevicon -->
+  <link rel="icon" href="{% static 'reg/images/fevicon.png' %}" type="image/gif" />
+  <!-- Scrollbar Custom CSS -->
+  <link rel="stylesheet" href="{% static 'reg/css/jquery.mCustomScrollbar.min.css' %}">
+  <!-- Tweaks for older IEs-->
+  <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
+  <!-- owl stylesheets -->
+  <link rel="stylesheet" href="{% static 'reg/css/owl.carousel.min.css' %}">
+  <link rel="stylesheet" href="{% static 'reg/css/owl.theme.default.min.css' %}">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/2.1.5/jquery.fancybox.min.css"
+    media="screen">
+
+
+
+
+  <style>
+    @import url('https://fonts.googleapis.com/css?family=Poppins:400,500,600,700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    html,
+    body {
+      display: grid;
+      height: 100%;
+      width: 100%;
+      place-items: center;
+      background: -webkit-linear-gradient(left, #60e7e78f, #f9fbfcc0);
+    }
+
+    ::selection {
+      background: #fa4299;
+      color: #fff;
+    }
+
+    .wrapper {
+      overflow: hidden;
+      max-width: 390px;
+      background: #fff;
+      padding: 30px;
+      border-radius: 5px;
+      box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.1);
+      margin-top:20px auto;
+      position:absolute;
+    }
+
+    .wrapper .title-text {
+      display: flex;
+      width: 200%;
+    }
+
+    .wrapper .title {
+      width: 50%;
+      font-size: 35px;
+      font-weight: 600;
+      text-align: center;
+      transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    .wrapper .slide-controls {
+      position: relative;
+      display: flex;
+      height: 50px;
+      width: 100%;
+      overflow: hidden;
+      margin: 30px 0 10px 0;
+      justify-content: space-between;
+      border: 1px solid lightgrey;
+      border-radius: 5px;
+    }
+
+    .slide-controls .slide {
+      height: 100%;
+      width: 100%;
+      color: #fff;
+      font-size: 18px;
+      font-weight: 500;
+      text-align: center;
+      line-height: 48px;
+      cursor: pointer;
+      z-index: 1;
+      transition: all 0.6s ease;
+    }
+
+    .slide-controls label.signup {
+      color: #000;
+    }
+
+    .slide-controls .slider-tab {
+      position: absolute;
+      height: 100%;
+      width: 50%;
+      left: 0;
+      z-index: 0;
+      border-radius: 5px;
+      background: -webkit-linear-gradient(left, #a445b2, #fa4299);
+      transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    input[type="radio"] {
+      display: none;
+    }
+
+    #signup:checked~.slider-tab {
+      left: 50%;
+    }
+
+    #signup:checked~label.signup {
+      color: #fff;
+      cursor: default;
+      user-select: none;
+    }
+
+    #signup:checked~label.login {
+      color: #000;
+    }
+
+    #login:checked~label.signup {
+      color: #000;
+    }
+
+    #login:checked~label.login {
+      cursor: default;
+      user-select: none;
+    }
+
+    .wrapper .form-container {
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .form-container .form-inner {
+      display: flex;
+      width: 200%;
+    }
+
+    .form-container .form-inner form {
+      width: 50%;
+      transition: all 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    .form-inner form .field {
+      height: 50px;
+      width: 100%;
+      margin-top: 20px;
+    }
+
+    .form-inner form .field input {
+      height: 100%;
+      width: 100%;
+      outline: none;
+      padding-left: 15px;
+      border-radius: 5px;
+      border: 1px solid lightgrey;
+      border-bottom-width: 2px;
+      font-size: 17px;
+      transition: all 0.3s ease;
+    }
+
+    .form-inner form .field input:focus {
+      border-color: #fc83bb;
+      /* box-shadow: inset 0 0 3px #fb6aae; */
+    }
+
+    .form-inner form .field input::placeholder {
+      color: #999;
+      transition: all 0.3s ease;
+    }
+
+    form .field input:focus::placeholder {
+      color: #b3b3b3;
+    }
+
+    .form-inner form .pass-link {
+      margin-top: 5px;
+    }
+
+    .form-inner form .signup-link {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .form-inner form .pass-link a,
+    .form-inner form .signup-link a {
+      color: #fa4299;
+      text-decoration: none;
+    }
+
+    .form-inner form .pass-link a:hover,
+    .form-inner form .signup-link a:hover {
+      text-decoration: underline;
+    }
+
+    form .btn {
+      height: 50px;
+      width: 100%;
+      border-radius: 5px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    form .btn .btn-layer {
+      height: 100%;
+      width: 300%;
+      position: absolute;
+      left: -100%;
+      background: -webkit-linear-gradient(right, #74d0e77a, #30e9f78e, #a445b2, #fa4299);
+      border-radius: 5px;
+      transition: all 0.4s ease;
+      ;
+    }
+
+    form .btn:hover .btn-layer {
+      left: 0;
+    }
+
+    form .btn input[type="submit"] {
+      height: 100%;
+      width: 100%;
+      z-index: 1;
+      position: relative;
+      background: none;
+      border: none;
+      color: #fff;
+      padding-left: 0;
+      border-radius: 5px;
+      font-size: 20px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+/*code for bg video*/
+    #bg-video {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      z-index: -1;
+    }
+  </style>
+</head>
+<!--header section start -->
+
+<body>
+
+  <!--<div class="header_section header_bg">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+      {% comment %} <div class="logo"><a href="{% static 'index.html' %}"><img src="{% static 'images/logo.png' %}"></a></div> {% endcomment %}
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="/">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register">Register</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login">Login</a>
+          </li> 
+          <li class="nav-item">
+            <a class="nav-link" href="#">Contact Us</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+</div>-->
+  <!--header section end -->
+  
+
+  <!--Register start -->
+
+  <body>
+    
+    <video autoplay muted loop id="bg-video">
+      <source src="{% static 'video/gfp-astro-timelapse.mp4' %}" type="video/mp4">
+    </video>
+    <div class="wrapper">
+      <div class="title-text">
+        {% comment %} <div class="title login">
+          Login Form
+        </div> {% endcomment %}
+        <div class="title signup">
+          Signup Form
+        </div>
+      </div>
+      {% comment %} <div class="form-container">
+        <div class="slide-controls">
+          <input type="radio" name="slide" id="login" checked>
+          <input type="radio" name="slide" id="signup">
+          <label for="login" class="slide login">Login</label>
+          <label for="signup" class="slide signup">Signup</label>
+          <div class="slider-tab"></div>
+        </div> {% endcomment %}
+        <div class="form-inner">
+          {% comment %} <form class="login" method="post">
+            {% csrf_token %}
+            <div class="field">
+              <input type="text" placeholder="username" name="uname" id="uname" required>
+            </div>
+            <div class="field">
+              <input type="text" placeholder="Email Address" name="email" id="email" required>
+            </div>
+            <div class="field">
+              <input type="password" placeholder="Password" name="pw" id="pw" required>
+            </div>
+            <div class="pass-link">
+              <a href="#">Forgot password?</a>
+            </div>
+            <div class="field btn">
+              <div class="btn-layer"></div>
+              <input type="submit" value="Login">
+            </div>
+            <div class="signup-link">
+              Not a member? <a href="">Signup now</a>
+            </div> {% endcomment %}
+          </form>
+          <form action="#" class="signup" method="post">
+            {% csrf_token%}
+            <div class="field">
+              <input type="text" placeholder="Firstname" name="first" id="first" required>
+            </div>
+            <div class="field">
+              <input type="text" placeholder="Lastname" name="last" id="last" required>
+            </div>
+            <div class="field">
+              <input type="text" placeholder="username" name="uname" id="uname" required>
+            </div>
+            <div class="field">
+              <input type="text" placeholder="Email Address" name="email" id="email" required>
+            </div>
+            <div class="field">
+              <input type="password" placeholder="Password" name="pw" id="pw" required>
+            </div>
+            <div class="field">
+              <input type="password" placeholder="Confirm password" name="cpw" id="cpw" required>
+            </div>
+            <div class="field btn">
+              <div class="btn-layer"></div>
+              <input type="submit" value="Signup">
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script>
+        {% comment %} 
+      const loginText = document.querySelector(".title-text .login");
+      const loginForm = document.querySelector("form.login");
+      const loginBtn = document.querySelector("label.login");{% endcomment %}
+      const signupBtn = document.querySelector("label.signup");
+      const signupLink = document.querySelector("form .signup-link a");
+      signupBtn.onclick = (() => {
+        loginForm.style.marginLeft = "-50%";
+        loginText.style.marginLeft = "-50%";
+      });
+      loginBtn.onclick = (() => {
+        loginForm.style.marginLeft = "0%";
+        loginText.style.marginLeft = "0%";
+      });
+      signupLink.onclick = (() => {
+        signupBtn.click();
+        return false;
+      });
+    </script>
+  </body>
+
+</html>
+
+
+
+<!--footer section start -->
+<!--<div class="footer_section layout_padding margin_top_90">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 col-sm-6">
+        <h4 class="about_text">About Financial</h4>
+        <div class="location_text"><img src="{% static 'images/map-icon.png' %}"><span
+            class="padding_left_15">Locations</span></div>
+        <div class="location_text"><img src="{% static 'images/call-icon.png' %}"><span class="padding_left_15">+01
+            9876543210</span></div>
+        <div class="location_text"><img src="{% static 'images/mail-icon.png' %}"><span
+            class="padding_left_15">demo@gmail.com</span></div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <h4 class="about_text">About Financial</h4>
+        <p class="dolor_text">ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <h4 class="about_text">Instagram</h4>
+        <div class="footer_images">
+          <div class="footer_images_left">
+            <div class="image_12"><img src="{% static 'images/img-12.png' %}"></div>
+            <div class="image_12"><img src="{% static 'images/img-12.png' %}"></div>
+            <div class="image_12"><img src="{% static 'images/img-12.png' %}"></div>
+          </div>
+          <div class="footer_images_right">
+            <div class="image_12"><img src="{% static 'images/img-12.pn' %}g"></div>
+            <div class="image_12"><img src="{% static 'images/img-12.png' %}"></div>
+            <div class="image_12"><img src="{% static 'images/img-12.png' %}"></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-3 col-sm-6">
+        <h4 class="about_text">Newsletter</h4>
+        <input type="text" class="mail_text" placeholder="Enter your email" name="Enter your email">
+        <div class="subscribe_bt"><a href="#">Subscribe</a></div>
+        <div class="footer_social_icon">
+          <ul>
+            <li><a href="#"><img src="{% static 'reg/images/fb-icon1.png' %}"></a></li>
+            <li><a href="#"><img src="{% static 'reg/images/twitter-icon1.png' %}"></a></li>
+            <li><a href="#"><img src="{% static 'reg/images/linkedin-icon1.png' %}"></a></li>
+            <li><a href="#"><img src="{% static 'reg.images/youtub-icon1.png' %}"></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>-->
+    <!-- copyright section start -->
+    <!--<div class="copyright_section">
+      <div class="copyright_text">Copyright 2019 All Right Reserved By <a href="https://html.design">Free html
+          Templates</a></div>
+    </div>-->
+    <!-- copyright section end -->
+  <!--</div>
+</div>-->
+<!--footer section end -->
+
+<!--{% for i in messages %}
+<script>alert("{{i}}")</script>
+{% endfor %}-->

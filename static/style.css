@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    font-family: sans-serif;
+}
+.hero{
+    height: 100%;
+    width:100%;
+    background: -webkit-linear-gradient(left, #60e7e78f, #f9fbfcc0);
+    background-position:center;
+    background-size:cover;
+    position:absolute;
+}
+.form-box{
+    width:380px;
+    height:480px;
+    position: relative;
+    margin:6% auto;
+    background:white;
+    padding:5px;
+    overflow:hidden;
+    text-align: center; /* Center align text within .form-box */
+
+}
+.form-box h2 {
+    margin-top: 35px ; /* Adjust the margin-top to position the titles */
+    margin-bottom: 15px;
+    font-size: 24px; /* Adjust the font size as needed */
+    color: #333; /* Text color */
+    font-weight: bold; /* Bold font weight */
+}
+.button-box{
+    width:220px;
+    margin:35px auto;
+    position:relative;
+    box-shadow: 0 0 20px 9px #ff61241f;
+    border-radius:30px;
+    
+    
+}
+.toggle-btn
+{
+    padding:10px 30px;
+    cursor:pointer;
+    background:transparent;
+    border:0;
+    outline:none;
+    position:relative;
+    left: 6px; /* Adjust the left position to move the button to the right */
+
+    
+}
+#btn
+{
+    top:0;
+    left:0;
+    position:absolute;
+    width:120px;
+    height:100%;
+    background: linear-gradient(to right, #ff10af, #40eaf0be);
+    border-radius: 30px;
+    transition: .5s;
+}
+.input-group{
+    top:180px;
+    position:absolute;
+    width:280px;
+    transition: .5s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: -10px; /* Adjust the negative margin to move the input group up */
+    
+}
+
+.input-field{
+    width:100%;
+    padding:5px 0;
+    margin:13px 0;
+    border-left: 0;
+    border-top: 0;
+    border-right: 0;
+    border-bottom:1px solid #999;
+    outline:none;
+    background:transparent;
+}
+.submit-btn{
+    width:85%;
+    padding:10px 30px;
+    cursor:pointer;
+    display:block;
+    background: linear-gradient(to right, #ff10af, #40eaf0be);
+    border:0;
+    outline:none;
+    border-radius: 30px;
+    align-items: center;
+    margin:10px;
+}
+#login{
+    left:50px;
+}
+#register{
+    left:450px;
+}
